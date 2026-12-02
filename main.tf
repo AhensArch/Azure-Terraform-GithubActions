@@ -10,7 +10,7 @@ terraform {
     resource_group_name = "kml_rg_main-f646fedd88324fec"
     storage_account_name = "stellarstate1776163513"
     container_name       = "tfstate"
-    key                  = "terraform.tfstate"
+    key                  = "stellar-VM-01.tfstate"
   }
 }
 
