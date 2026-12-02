@@ -11,16 +11,15 @@ Create the remote state storage resources in Azure before running the workflow:
 * **Storage Account:** `stellarstate1776163513`
 * **Container:** `tfstate`
 
-```bash
-az group create --name <resource-group-name> --location <azure-region>
+### Change in main.tf
+* `resource_group_name`
 
-az storage account create \
-  --name stellarstate1776163513 \
-  --resource-group <resource-group-name> \
-  --location <azure-region> \
-  --sku Standard_LRS
+### Change secret/env
+* `AZURE_CLIENT_ID`
+* `AZURE_CLIENT_SECRET`
+* `AZURE_PASSWORD`
+* `AZURE_SUBSCRIPTION_ID`
+* `AZURE_TENANT_ID`
+* `AZURE_USERNAME`
 
-az storage container create \
-  --name tfstate \
-  --account-name stellarstate1776163513 \
-  --auth-mode login
+
