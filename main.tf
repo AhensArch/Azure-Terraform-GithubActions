@@ -1,6 +1,3 @@
-Here is the complete, updated `main.tf` combining your existing Azure VNet, subnet, public IP, NIC, and Ubuntu VM with the `azurerm` backend (`key = "terraform.tfstate"`), NSG (allowing SSH and HTTP), and `cloud-init` Nginx setup:
-
-```hcl
 # 1. Define the Provider & Backend
 terraform {
   required_providers {
@@ -146,5 +143,3 @@ resource "azurerm_linux_virtual_machine" "vm" {
 output "public_ip_address" {
   value = azurerm_public_ip.pip.ip_address
 }
-
-```
