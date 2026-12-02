@@ -7,7 +7,7 @@ terraform {
     }
   }
   backend "azurerm" {
-    resource_group_name = "1-a2193887-playground-sandbox"
+    resource_group_name = "kml_rg_main-f646fedd88324fec"
     storage_account_name = "stellarstate1776163513"
     container_name       = "tfstate"
     key                  = "terraform.tfstate"
@@ -22,7 +22,7 @@ provider "azurerm" {
 
 # 2. Reference EXISTING Resource Group (The Sandbox one)
 data "azurerm_resource_group" "sandbox_rg" {
-  name = "1-a2193887-playground-sandbox" # Change this to the exact name from your portal
+  name = "kml_rg_main-f646fedd88324fec" 
 }
 
 # 3. Virtual Network
